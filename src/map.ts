@@ -190,7 +190,7 @@ export function render() {
     new CartoLayer({
       connection: 'carto_dw',
       type: MAP_TYPES.TILESET,
-      data: 'cartobq.public_account.osm_buildings_tileset',
+      data: 'carto-public-resources.public_account.osm_buildings_tileset',
       getFillColor: [49,153,107],
       getLineColor: [244,177,52],
       getLineWidth: 3,
